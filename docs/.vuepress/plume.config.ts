@@ -44,7 +44,7 @@ export default defineThemeConfig({
 
   /* 站点页脚 */
   footer: {
-    message: 'Copyright by <b>地藏经</b> Power by <a target="_blank" href="https://github.com/huyunan">huyunan</a>',
+    message: 'Copyright by <b>地藏经 huyunan</b>    <a href="https://beian.miit.gov.cn/" target="_blank">辽ICP备2025051594号</a>',
     copyright: '',
   },
 
